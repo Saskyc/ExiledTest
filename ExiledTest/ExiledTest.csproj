@@ -12,6 +12,7 @@
         <AssemblyName>ExiledTest</AssemblyName>
         <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
         <FileAlignment>512</FileAlignment>
+        <LangVersion>latest</LangVersion>
     </PropertyGroup>
     <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
         <PlatformTarget>AnyCPU</PlatformTarget>
@@ -56,6 +57,18 @@
         <Reference Include="System.Xml"/>
     </ItemGroup>
     <ItemGroup>
+        <Compile Include="Commands\LookAtMe.cs" />
+        <Compile Include="Commands\LookDownCommand.cs" />
+        <Compile Include="Commands\LookLeftCommand.cs" />
+        <Compile Include="Commands\LookRightCommand.cs" />
+        <Compile Include="Commands\LookUpCommand.cs" />
+        <Compile Include="Commands\MoveBackwardCommand.cs" />
+        <Compile Include="Commands\MoveForwardCommand.cs" />
+        <Compile Include="Commands\NpcJumpCommand.cs" />
+        <Compile Include="Commands\NpcUnZoomCommand.cs" />
+        <Compile Include="Commands\NpcZoomCommand.cs" />
+        <Compile Include="Commands\ReloadNpcCommand.cs" />
+        <Compile Include="Commands\ShootCommand.cs" />
         <Compile Include="Config.cs" />
         <Compile Include="EntryPoint.cs" />
         <Compile Include="Properties\AssemblyInfo.cs"/>
